@@ -239,6 +239,8 @@ in
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/settings.json";
   home.file.".claude/skills".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/skills";
+  home.file.".claude/agents".source =
+    config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/agents";
   home.file.".claude/statusline-command.sh".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/statusline-command.sh";
   # Sources only. wezterm copies the half matching the current macOS appearance
